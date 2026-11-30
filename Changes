@@ -1,5 +1,10 @@
 Revision history for Test-Mojo-Plack
 
+Unreleased
+        Link the GitHub repository and declare the perl version in META
+        Remove a stray tarball from MANIFEST
+        Ship the Catalyst view the Catalyst test needs
+
 0.13    2021-07-18 16:20
         Slurp entire body in glob ref mode
 

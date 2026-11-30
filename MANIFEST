@@ -12,10 +12,10 @@ t/boilerplate.t
 t/catalyst/catalyst.t
 t/catalyst/MyApp/lib/MyApp.pm
 t/catalyst/MyApp/lib/MyApp/Controller/Root.pm
+t/catalyst/MyApp/lib/MyApp/View/JSON.pm
 t/catalyst/MyApp/myapp.conf
 t/catalyst/MyApp/myapp.psgi
 t/lib/FakeDancerApp.pm
 t/manifest.t
 t/pod-coverage.t
 t/pod.t
-Test-Mojo-Plack-0.09.tar.gz
